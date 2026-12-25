@@ -16,7 +16,7 @@ Get spectrum plots from Frequency Analysis: click `Analyze > Plot Spectrum... > 
 Larger size will make a more detailed plot.
 
 #### Manual Input
-The frequency plot needs to be of the following format:
+The spectrum plot needs to be of the following format:
 ```txt
 Frequency (Hz)	Level (dB)
 1.345825	-50.247345
@@ -28,7 +28,7 @@ One frequency-level pair per line, separated by `\t`
 
 ### 2. Generate EQ curve
 
-```sh
+```bash
 python3 delta-eq.py base_spectrum.txt <target_spectrum.txt>
 ```
 
@@ -38,4 +38,5 @@ you can specify output filename with `--output new_curve.txt`
 In Audacity, select the track you want to apply EQ to, then go `Effect > EQ and Filters > Filter Curve EQ > Presets & settings > Import...`
 
 You can preview the changed track with `Preview` button, and `Apply` changes.
-If you want to modify the target track instead of the base, you can click `Invert`. 
+
+If you want to modify the target track instead of the base, you can click `Invert` to flip the curve. 
